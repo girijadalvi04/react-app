@@ -1,0 +1,16 @@
+event handling- 
+Binding in render()
+Arrow function in render 
+Binding in class constructor 
+class property as arrow function 
+
+conditional st- 
+if else 
+element variables
+ternary operator 
+short circuit op 
+
+1.create component class based
+2.state logic login:true 
+3.true-output 
+4.false-output 
